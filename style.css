@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap');
+
+:root {
+	font-family: 'DM Sans', sans-serif;
+	color: #172554;
+	background: #eef4ff;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+
+body {
+	min-width: 280px;
+	min-height: 100vh;
+	margin: 0;
+	display: grid;
+	place-items: center;
+	padding: 24px;
+	background:
+		radial-gradient(ellipse at 15% 15%, rgb(191 219 254 / 65%), transparent 38%),
+		radial-gradient(ellipse at 85% 85%, rgb(221 214 254 / 70%), transparent 40%),
+		linear-gradient(135deg, #f8fbff, #edf2ff);
+}
+
+/* Card styling works with common counter-app wrapper names. */
+
+
+h1, h2 {
+	margin: 0 0 12px;
+	color: #172554;
+	font-family: 'Outfit', sans-serif;
+	font-size: clamp(1.8rem, 6vw, 2.35rem);
+	font-weight: 600;
+	letter-spacing: -0.045em;
+}
+
+p {
+	margin: 0 0 28px;
+	color: #71809f;
+	font-size: .96rem;
+}
+
+#count, #counter, .count, .counter-value, output {
+	display: block;
+	margin: 28px 0;
+	color: #315ce8;
+	font-family: 'Outfit', sans-serif;
+	font-size: clamp(4rem, 18vw, 6rem);
+	font-weight: 700;
+	line-height: 1;
+	font-variant-numeric: tabular-nums;
+}
+
+button {
+	min-width: 54px;
+	min-height: 52px;
+	padding: 12px 20px;
+	border: 0;
+	border-radius: 15px;
+	background: #315ce8;
+	color: #fff;
+	font: 600 1rem 'DM Sans', sans-serif;
+	cursor: pointer;
+	box-shadow: 0 7px 16px rgb(49 92 232 / 22%);
+	transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+
+button:hover {
+	transform: translateY(-2px);
+	background: #244bd0;
+	box-shadow: 0 10px 20px rgb(49 92 232 / 28%);
+}
+
+button:active { transform: translateY(0); }
+button + button { margin-left: 10px; }
+
+button:focus-visible {
+	outline: 3px solid #a5baff;
+	outline-offset: 3px;
+}
+
+@media (max-width: 380px) {
+	.container, .counter-container, .counter-app, .app, main { padding: 28px 20px; }
+	button { min-width: 48px; padding-inline: 15px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after { transition-duration: .01ms !important; }
+}
